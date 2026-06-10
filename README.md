@@ -1,5 +1,7 @@
 # Alibaba Java Coding Guidelines Skill
 
+[![skills.sh](https://skills.sh/b/zl7261/alibaba-java-coding-guidelines)](https://skills.sh/zl7261/alibaba-java-coding-guidelines)
+
 Apply [Alibaba Java Coding Guidelines](https://github.com/alibaba/Alibaba-Java-Coding-Guidelines)
 to Java projects with small, behavior-preserving changes.
 
@@ -10,7 +12,25 @@ machine-readable hints for the same guideline set.
 
 ## Install
 
-Clone the repository, then run:
+Install from [skills.sh](https://skills.sh/zl7261/alibaba-java-coding-guidelines):
+
+```bash
+npx skills add zl7261/alibaba-java-coding-guidelines
+```
+
+Install globally for Codex:
+
+```bash
+npx skills add zl7261/alibaba-java-coding-guidelines -g -a codex
+```
+
+To inspect the skill before installing:
+
+```bash
+npx skills add zl7261/alibaba-java-coding-guidelines --list
+```
+
+You can also clone the repository and run the local installer:
 
 ```bash
 ./install.sh
