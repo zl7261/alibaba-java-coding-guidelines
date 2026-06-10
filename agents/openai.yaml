@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alibaba Java Coding Guidelines"
+  short_description: "Apply Alibaba Java style rules"
+  default_prompt: "Use $alibaba-java-coding-guidelines to review and fix Java code according to Alibaba Java Coding Guidelines."
